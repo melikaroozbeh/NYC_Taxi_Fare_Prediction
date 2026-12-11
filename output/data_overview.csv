@@ -1,0 +1,26 @@
+,Data Type,Unique Values,Missing Values
+key,string,487893,0
+fare_amount,Float64,1637,0
+pickup_datetime,string,467806,0
+pickup_longitude,Float64,94742,0
+pickup_latitude,Float64,118665,0
+dropoff_longitude,Float64,107200,0
+dropoff_latitude,Float64,134439,0
+passenger_count,Int64,6,0
+pickup_datetime_parsed,"datetime64[us, America/New_York]",467806,0
+pickup_hour,int32,24,0
+pickup_day,str,7,0
+pickup_month,int32,12,0
+distance_km,Float64,482616,0
+pickup_to_jfk,Float64,486958,0
+dropoff_to_jfk,Float64,487244,0
+pickup_to_laguardia,Float64,486958,0
+dropoff_to_laguardia,Float64,487244,0
+pickup_to_newark,Float64,486958,0
+dropoff_to_newark,Float64,487244,0
+hour_sin,float64,21,0
+hour_cos,float64,22,0
+day_sin,float64,7,0
+day_cos,float64,7,0
+month_sin,float64,11,0
+month_cos,float64,11,0

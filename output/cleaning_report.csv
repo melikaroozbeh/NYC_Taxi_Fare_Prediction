@@ -1,0 +1,7 @@
+Metric,Count
+Original Sample Rows,500000
+Rows Removed (Invalid/Missing Values),1753
+Rows After Invalid Value Removal,498247
+Rows Removed (Zero Coordinates),9824
+Final Rows After Initial Cleaning,488423
+Total Rows Removed,11577

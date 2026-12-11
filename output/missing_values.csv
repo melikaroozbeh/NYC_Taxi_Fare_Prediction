@@ -1,0 +1,26 @@
+,Missing Values
+key,0
+fare_amount,0
+pickup_datetime,0
+pickup_longitude,0
+pickup_latitude,0
+dropoff_longitude,0
+dropoff_latitude,0
+passenger_count,0
+pickup_datetime_parsed,0
+pickup_hour,0
+pickup_day,0
+pickup_month,0
+distance_km,0
+pickup_to_jfk,0
+dropoff_to_jfk,0
+pickup_to_laguardia,0
+dropoff_to_laguardia,0
+pickup_to_newark,0
+dropoff_to_newark,0
+hour_sin,0
+hour_cos,0
+day_sin,0
+day_cos,0
+month_sin,0
+month_cos,0

@@ -1,0 +1,4 @@
+Condition,Count
+Distance > 100 km,22
+Fare > $300,3
+Fare > $300 and Distance < 1 km,2
